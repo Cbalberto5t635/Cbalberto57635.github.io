@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Espacio Rosado · Para Marianita</title>
+<link rel="icon" href="assets/corazon.svg"><link rel="stylesheet" href="css/estilo.css">
+<script defer src="js/cielo.js"></script><script defer src="js/inicio.js"></script><script defer src="js/diario.js"></script>
+<link rel="stylesheet" href="css/notitas.css">
+<script defer src="js/fondo.js"></script><script defer src="js/notitas.js"></script>
+</head>
+<body id="inicio">
+<header><a class="logo" href="#inicio"><img src="assets/corazon.svg" alt="">Espacio Rosado</a>
+<button id="menu" aria-expanded="false" aria-controls="links" aria-label="Menú">☰</button>
+<nav id="links"><a href="#inicio">Inicio</a><a href="#musica">Aplicación</a><a href="#novedades">Novedades</a><button data-blog><i data-i="book"></i>Mi blog</button><a class="pill" href="cajita.html"><i data-i="music"></i>Cajita musical</a></nav></header>
+<aside id="radio" aria-label="Música de fondo">
+<audio id="fondo" preload="none"></audio>
+<audio id="sansAudio" src="assets/sans.mp3" preload="auto"></audio>
+<div id="playlist" hidden><label>Melodías de cbalberto<select id="tracks"></select></label>
+<label>Volumen <input type="range" id="volume" min="0" max="100" value="30"></label>
+<span id="audioStatus" role="status"></span></div>
+<div class="transport"><button id="toggleMusic" aria-label="Reproducir música de fondo"></button>
+<button id="trackName" aria-expanded="false" aria-controls="playlist"></button>
+<button id="nextTrack" aria-label="Siguiente canción"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 5L16 12L5 19Z M19 5V19"/></svg></button>
+<button type="button" id="sans" title="Toca para escuchar a Sans o mantén pulsado para repetir" aria-label="Sans. Mantén pulsado para repetir el sonido">Sans</button></div></aside>
+<main>
+<section class="portada">
+<div class="sky"><canvas aria-hidden="true"></canvas></div>
+<div class="saludo">
+<div class="wings"><img src="assets/corazon.svg" alt=""></div>
+<h1>Bienvenida, <em>Marianita</em></h1>
+<p>Hice este rinconcito para ti, mi amor. Aquí te dejo recuerdos,<br> música y pequeños regalos para alegrarte el día. ♡</p>
+<a href="#novedades" class="cta">Ver novedades <i data-i="down"></i></a>
+</div>
+<div class="album" aria-label="Nuestros recuerdos"><div class="row"></div><div class="row"></div>
+<button id="pause" aria-label="Pausar fotos"><i data-i="pause"></i></button></div>
+</section>
+<section id="musica" class="block">
+<div class="app">
+<div class="player"><div class="disc"></div><div class="cover"><img src="assets/corazon.svg" alt=""><b>Para ti</b><span>✦　♪　✦</span></div></div>
+<div><small>♫　TU APLICACIÓN</small><h2>Música para ti</h2>
+<p>Un reproductor hecho pensando en ti, desde la primera canción hasta el último detalle.</p>
+<div id="latest"></div><details><summary>Historial de versiones</summary><div id="versions"></div></details></div>
+</div></section>
+<section id="novedades" class="block">
+<small>✦　CARTITAS PARA TI　✦</small>
+<h2>Tablón de novedades</h2><p>Toca una notita para abrirla.</p>
+<div class="board" id="board">
+<button class="note rosa" data-note="espacio"><i data-i="heart"></i>Actualización del Espacio Rosado<span>Lo nuevo en tu rincón</span></button>
+<button class="note crema" data-note="app"><i data-i="headphones"></i>Tu aplicación de música<span>Ya llegó la versión 0.2.9</span></button>
+<button class="note lila" data-blog><i data-i="book"></i>Ya puedes entrar en tu blog, mi amor<span>Un diario solo para ti</span></button>
+<button class="note verde" data-note="caja"><i data-i="music"></i>Tu cajita musical<span>Seis melodías para ti</span></button>
+</div>
+<button id="stack" aria-label="Crear un post-it">
+<span class="pile"><span>＋</span></span>
+<span>Dejar una notita <b>♡</b></span></button>
+<div id="sharing"></div>
+</section>
+</main>
+<footer>Hecho con <img src="assets/corazon.svg" alt="amor"> para Marianita</footer>
+<dialog id="memo" aria-labelledby="memoTitle">
+<button class="close" aria-label="Cerrar">×</button>
+<h2 id="memoTitle">Una notita para ti</h2>
+<textarea id="words" aria-label="Escribe tu mensaje" maxlength="1400" rows="7" placeholder="Hoy quería decirte que…" autofocus></textarea>
+<small id="count"></small>
+<p id="privacy"></p>
+<div class="actions">
+<button class="primary" id="pin">Colgar en el tablón</button>
+<button id="share">Compartir</button><button id="removeMemo">Quitar</button>
+</div>
+<p id="messageStatus" role="status"></p>
+<input id="messageLink" aria-label="Enlace de la nota" readonly hidden>
+</dialog>
+<dialog id="letter"><button class="close" aria-label="Cerrar">×</button><article></article></dialog>
+<template id="espacio"><h2>Actualización del Espacio Rosado</h2>
+<p>Holaaa, mi corazón. ¿Te acuerdas de que la otra página, aunque te la hice con mucho amor, era algo feita? La verdad es que, aunque supiera programar en HTML, se me daban fatal otras cosas de animaciones y diseños, pero estuve aprendiendo para darte algo que se asemejara más a lo que quería darte esa primera vez :3</p>
+<p>Espero que con esto, aunque sea, entiendas una fracción del amor que siento por ti. Sé que tal vez no es el mejor regalo, ni lo más usual que una persona que te ama suela darte… pero esta es mi manera de decirte que te amo.</p>
+<p>Ahora hay más cosas. Tu cajita musical está terminada, tu reproductor está mejorado y el botón de Sans y la música están más optimizados :D</p>
+<p>También, si quieres darme mensajitos, si alguna vez perdemos el Whats u otra forma de comunicarnos, puedes poner una hojita o yo una para ti, y podremos verla ^^. Es un prototipo, pero espero que funcione bien.</p>
+<p class="firma">Te amo<br>–Adriancito</p></template>
+<template id="app"><h2>Ya llegó la versión 0.2.9</h2>
+<p>Hola, mi amorcito. La primera versión era la 0.0.0, ¿chi te acuerdas? En ese entonces cometí un fokin error que fue programar en C++ sin saber que en VSC (mi motor de trabajo) es bastante complicado hacer varias funciones. Y súmale que, de igual forma que con la página, no sabía diseñar de la mejor manera ni mucho menos con la mejor calidad. Con decirte que fueron horas extenuantes de intentar hacer el botón de subir y bajar volumen en la primera versión…</p>
+<p>En las versiones posteriores lo único que hice fue algo que me pediste :3, meter las melodías que yo descarté porque o no me gustaron o no reflejaban al 100% lo que quería darte.</p>
+<p>Pero ahora, en esta nueva versión de la app, verás diversos cambios en la interfaz, el diseño y una producción mucho más profesional. Me tomó un buen tiempo y espero que esta sea una manera adecuada de decirte «nunca dejé de trabajar en tu regalo».</p>
+<p>Así es, aunque vengan más detalles para ti en el futuro, este será «mi regalo eterno para ti».</p>
+<p>Por cierto, prueba poner «gato» en el buscador de tu nuevo reproductor y dale Enter. Te prometo que no te arrepentirás jiji</p>
+<p class="firma">–Adriancito</p><a class="cta" href="#musica">Ver la aplicación</a></template>
+<template id="caja"><h2>¡Ya tienes cajita musical!</h2>
+<p>Por fin te pude dejar una cajita dorada y no un PNG del Google AJAJAJSN. Se abre con un toque.</p>
+<p>Dentro guardé varias melodías que hice en mis ratos libres trasladándome a Meli, aunque espero que recuerdes que la primera melodía que subí fue un cover de la canción «Francis Forever» de Mitski.</p>
+<p>Recuerda abrir la tapa, elegir tu melodía y mirar cómo suena ♡</p>
+<p class="firma">–Adriancito</p><a class="cta" href="cajita.html">Ir a la cajita musical</a></template>
+<dialog id="blog"><div class="bar"><b>♡　Mi blog · Marianita</b><button class="close" aria-label="Cerrar">×</button></div>
+<div id="gate">
+<h2>Querido diario…</h2><p>Este espacio es tuyo, mi amor. Yo no recibo lo que escribes. Tu diario se guarda cifrado solo en este navegador.</p>
+<form id="unlock" autocomplete="off"><label>Contraseña<input type="password" required id="pass" minlength="8" placeholder="Mínimo 8 caracteres"></label>
+<label id="again">Repite tu contraseña<input type="password" id="repeat"></label>
+<button class="cta" id="enter"></button></form>
+<p>Si olvidas la contraseña no hay forma de recuperar las hojas. Descarga una copia cifrada antes de cambiar de dispositivo o borrar los datos del navegador.</p>
+<label class="file">Restaurar una copia cifrada<input id="restore" type="file" accept=".json"></label></div>
+<div id="desk" hidden>
+<aside><label>Carpeta<select id="folders"></select></label><button id="folder">＋ Crear carpeta</button>
+<button id="new">＋ Nueva hoja</button><div id="entries"></div>
+<button id="export">↓ Copia cifrada</button><button id="lock">Cerrar con llave</button></aside>
+<div class="editor"><div class="tools"><button id="type">Escribir</button><button id="draw">Dibujar</button><input type="color" id="ink" value="#c63c77" aria-label="Color"><input type="range" min="1" max="22" value="4" id="width" aria-label="Grosor"><button id="erase">Borrar trazo</button><button id="undo">Deshacer dibujo</button></div>
+<div id="paper"><input id="title" autocomplete="off" maxlength="100" placeholder="Título de hoy" aria-label="Título"><time></time>
+<div id="page"><textarea id="body" autocomplete="off" aria-label="Mi entrada" placeholder="Hoy me siento…" spellcheck="true"></textarea><canvas id="art" width="1200" height="900"></canvas></div></div>
+<div class="tools"><button id="save">Guardar hoja</button><button id="remove">Eliminar hoja</button></div></div></div>
+<div id="status" role="status"></div></dialog>
+</body></html>

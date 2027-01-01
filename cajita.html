@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cajita musical · Espacio Rosado</title>
+<link rel="icon" href="assets/corazon.svg"><link rel="stylesheet" href="css/estilo.css">
+<link rel="stylesheet" href="css/cajita.css">
+<script defer src="js/cielo.js"></script><script defer src="js/cajita.js"></script>
+</head>
+<body class="night">
+<div class="sky"><canvas aria-hidden="true"></canvas></div>
+<a class="back pill" href="index.html#novedades">← Volver al tablón</a>
+<main>
+<small>✦　PARA MARIANITA　✦</small>
+<h1>Tu cajita <em>musical</em></h1>
+<button id="box" aria-expanded="false" aria-label="Abrir cajita"><canvas width="180" height="134"></canvas></button>
+<p id="hint" aria-live="polite">Toca la cajita para abrirla ♡</p>
+<div id="songs" hidden>
+<div class="melodies">
+<select id="melody" aria-label="Elegir melodía">
+<option value="francis-forever.mp3">Francis Forever · Mitski (cover)</option>
+<option value="Arrullo de larva.mp3">Arrullo de larva</option>
+<option value="Costuras al nacer.mp3">Costuras al nacer</option>
+<option value="El sonido del capricho.mp3">El sonido del capricho</option>
+<option value="Es ahora y lo se.mp3">Es ahora y lo sé</option>
+<option value="Lluvia dentro del panal.mp3">Lluvia dentro del panal</option>
+</select>
+<div class="melodyButtons">
+<button id="prevSong" aria-label="Melodía anterior">❮</button>
+<button class="cta" id="song">▶ Reproducir</button>
+<button id="nextSong" aria-label="Siguiente melodía">❯</button>
+</div>
+<div class="track"><input type="range" id="position" min="0" max="100" value="0" step=".01" aria-label="Posición de la canción"><span id="clock">0:00</span></div></div></div>
+</main>
+<audio id="tune" preload="metadata"></audio>
+</body></html>
